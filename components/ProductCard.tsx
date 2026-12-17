@@ -1,5 +1,6 @@
 import type { Product } from "@/data/product";
 import { whatsappLink } from "@/lib/whatsapp";
+import SmartLink from "./SmartLink";
 
 const formatPrice = (price: number) =>
   new Intl.NumberFormat("es-MX", {
@@ -48,13 +49,12 @@ export default function ProductCard({ product }: { product: Product }) {
           ))}
         </ul>
 
-        <a
-          href={href}
-          {...(external && { target: "_blank", rel: "noopener noreferrer" })}
-          className="mt-auto border border-hueso px-4 py-3 text-center text-xs uppercase tracking-[0.15em]"
-        >
-          Preguntar disponibilidad
-        </a>
+        <SmartLink
+            href={href}
+            className="mt-auto border border-hueso px-4 py-3 text-center text-xs uppercase tracking-[0.15em]"
+          >
+            Preguntar disponibilidad
+        </SmartLink>
       </div>
     </article>
   );

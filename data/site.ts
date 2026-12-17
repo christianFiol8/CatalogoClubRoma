@@ -3,6 +3,7 @@ export const site = {
   tagline: "Members Club",
   whatsapp: "", // pendiente: formato 52XXXXXXXXXX, sin + ni espacios
   instagram: "", // pendiente: handle sin @
+  carrier: "", //Nombre de la paquetería
   hero: {
     eyebrow: "Club Roma",
     description:
